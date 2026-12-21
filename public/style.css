@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #f0f4f8; display: flex; justify-content: center; padding-top: 80px; }
+.card { background: #fff; padding: 30px; border-radius: 10px; width: 420px; box-shadow: 0 4px 12px rgba(0,0,0,.1); }
+input { width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box; }
+button { padding: 10px 16px; background: #2563eb; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+.hidden { display: none; }
+#result { margin-top: 15px; display: flex; gap: 10px; align-items: center; }
+#message { color: #dc2626; }
